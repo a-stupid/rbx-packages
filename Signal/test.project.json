@@ -1,0 +1,32 @@
+{
+  "name": "SignalTest",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Signal": {
+        "$path": "src"
+      }
+    },
+    "ServerScriptService": {
+      "SignalTests": {
+        "$path": "tests"
+      }
+    },
+    "Workspace": {
+      "$properties": {
+        "FilteringEnabled": true
+      }
+    },
+    "Lighting": {
+      "$properties": {
+        "GlobalShadows": true,
+        "Technology": "Voxel"
+      }
+    },
+    "SoundService": {
+      "$properties": {
+        "RespectFilteringEnabled": true
+      }
+    }
+  }
+}
